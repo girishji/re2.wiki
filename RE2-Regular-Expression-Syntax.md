@@ -567,3 +567,5 @@ not more powerful.
 <tr><td><font color='#808080'><code>(*BSR_ANYCRLF)</code></font></td><td>set \R convention <small>(NOT SUPPORTED)</small> <small>PCRE</small></td></tr>
 <tr><td><font color='#808080'><code>(*BSR_UNICODE)</code></font></td><td><small>(NOT SUPPORTED)</small> <small>PCRE</small></td></tr>
 </table>
+
+Source: [RE2 Syntax](https://github.com/google/re2/wiki/Syntax)
