@@ -1,5 +1,7 @@
 **[Source](https://github.com/google/re2/wiki/Syntax)**
 
+## RE2 Regular Expression Syntax
+
 <p>
 Regular expressions are a notation for
 describing sets of character strings.
