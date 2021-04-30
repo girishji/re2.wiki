@@ -1,4 +1,4 @@
-Source: [](https://github.com/google/re2/wiki/Syntax)
+[Source](https://github.com/google/re2/wiki/Syntax)
 
 <p>
 Regular expressions are a notation for
